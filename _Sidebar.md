@@ -1,5 +1,5 @@
 [**Home**](Home)
 
 ## Items
-• [Accessories](Accessories)
-• [Weapons](Weapons)
+- [Accessories](Accessories)
+- [Weapons](Weapons)
